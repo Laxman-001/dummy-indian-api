@@ -1,0 +1,4202 @@
+[
+  {
+    "restaurantId": 1,
+    "restaurantName": "Veg Restaurant 1",
+    "restaurantType": "Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 274
+      },
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 268
+      }
+    ]
+  },
+  {
+    "restaurantId": 2,
+    "restaurantName": "Veg Restaurant 2",
+    "restaurantType": "Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 70
+      },
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 282
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 269
+      }
+    ]
+  },
+  {
+    "restaurantId": 3,
+    "restaurantName": "Veg Restaurant 3",
+    "restaurantType": "Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 168
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 72
+      }
+    ]
+  },
+  {
+    "restaurantId": 4,
+    "restaurantName": "Veg Restaurant 4",
+    "restaurantType": "Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 231
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 51
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 107
+      }
+    ]
+  },
+  {
+    "restaurantId": 5,
+    "restaurantName": "Veg Restaurant 5",
+    "restaurantType": "Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 98
+      },
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 197
+      }
+    ]
+  },
+  {
+    "restaurantId": 6,
+    "restaurantName": "Veg Restaurant 6",
+    "restaurantType": "Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 290
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 184
+      },
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 190
+      }
+    ]
+  },
+  {
+    "restaurantId": 7,
+    "restaurantName": "Veg Restaurant 7",
+    "restaurantType": "Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 143
+      },
+      {
+        "foodName": "Rava Upma",
+        "veg": true,
+        "price": 267
+      }
+    ]
+  },
+  {
+    "restaurantId": 8,
+    "restaurantName": "Veg Restaurant 8",
+    "restaurantType": "Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Rava Upma",
+        "veg": true,
+        "price": 190
+      },
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 56
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 295
+      }
+    ]
+  },
+  {
+    "restaurantId": 9,
+    "restaurantName": "Veg Restaurant 9",
+    "restaurantType": "Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 217
+      },
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 52
+      }
+    ]
+  },
+  {
+    "restaurantId": 10,
+    "restaurantName": "Veg Restaurant 10",
+    "restaurantType": "Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 179
+      },
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 246
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 60
+      }
+    ]
+  },
+  {
+    "restaurantId": 11,
+    "restaurantName": "Veg Restaurant 11",
+    "restaurantType": "Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Paneer Butter Masala",
+        "veg": true,
+        "price": 87
+      },
+      {
+        "foodName": "Rava Upma",
+        "veg": true,
+        "price": 206
+      }
+    ]
+  },
+  {
+    "restaurantId": 12,
+    "restaurantName": "Veg Restaurant 12",
+    "restaurantType": "Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 267
+      },
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 79
+      },
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 253
+      }
+    ]
+  },
+  {
+    "restaurantId": 13,
+    "restaurantName": "Veg Restaurant 13",
+    "restaurantType": "Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 124
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 199
+      }
+    ]
+  },
+  {
+    "restaurantId": 14,
+    "restaurantName": "Veg Restaurant 14",
+    "restaurantType": "Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 121
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 211
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 139
+      }
+    ]
+  },
+  {
+    "restaurantId": 15,
+    "restaurantName": "Veg Restaurant 15",
+    "restaurantType": "Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 228
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 289
+      }
+    ]
+  },
+  {
+    "restaurantId": 16,
+    "restaurantName": "Veg Restaurant 16",
+    "restaurantType": "Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 84
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 217
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 141
+      }
+    ]
+  },
+  {
+    "restaurantId": 17,
+    "restaurantName": "Veg Restaurant 17",
+    "restaurantType": "Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 198
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 137
+      }
+    ]
+  },
+  {
+    "restaurantId": 18,
+    "restaurantName": "Veg Restaurant 18",
+    "restaurantType": "Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 249
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 299
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 229
+      }
+    ]
+  },
+  {
+    "restaurantId": 19,
+    "restaurantName": "Veg Restaurant 19",
+    "restaurantType": "Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Rava Upma",
+        "veg": true,
+        "price": 194
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 145
+      }
+    ]
+  },
+  {
+    "restaurantId": 20,
+    "restaurantName": "Veg Restaurant 20",
+    "restaurantType": "Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 82
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 283
+      },
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 174
+      }
+    ]
+  },
+  {
+    "restaurantId": 21,
+    "restaurantName": "Veg Restaurant 21",
+    "restaurantType": "Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 70
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 71
+      }
+    ]
+  },
+  {
+    "restaurantId": 22,
+    "restaurantName": "Veg Restaurant 22",
+    "restaurantType": "Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 207
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 261
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 171
+      }
+    ]
+  },
+  {
+    "restaurantId": 23,
+    "restaurantName": "Veg Restaurant 23",
+    "restaurantType": "Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 235
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 141
+      }
+    ]
+  },
+  {
+    "restaurantId": 24,
+    "restaurantName": "Veg Restaurant 24",
+    "restaurantType": "Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 91
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 127
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 207
+      }
+    ]
+  },
+  {
+    "restaurantId": 25,
+    "restaurantName": "Veg Restaurant 25",
+    "restaurantType": "Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 240
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 253
+      }
+    ]
+  },
+  {
+    "restaurantId": 26,
+    "restaurantName": "Veg Restaurant 26",
+    "restaurantType": "Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 177
+      },
+      {
+        "foodName": "Paneer Butter Masala",
+        "veg": true,
+        "price": 141
+      },
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 239
+      }
+    ]
+  },
+  {
+    "restaurantId": 27,
+    "restaurantName": "Veg Restaurant 27",
+    "restaurantType": "Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 236
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 239
+      }
+    ]
+  },
+  {
+    "restaurantId": 28,
+    "restaurantName": "Veg Restaurant 28",
+    "restaurantType": "Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 204
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 154
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 238
+      }
+    ]
+  },
+  {
+    "restaurantId": 29,
+    "restaurantName": "Veg Restaurant 29",
+    "restaurantType": "Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Paneer Butter Masala",
+        "veg": true,
+        "price": 69
+      },
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 297
+      }
+    ]
+  },
+  {
+    "restaurantId": 30,
+    "restaurantName": "Veg Restaurant 30",
+    "restaurantType": "Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 284
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 216
+      },
+      {
+        "foodName": "Rava Upma",
+        "veg": true,
+        "price": 147
+      }
+    ]
+  },
+  {
+    "restaurantId": 31,
+    "restaurantName": "Veg Restaurant 31",
+    "restaurantType": "Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 162
+      },
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 232
+      }
+    ]
+  },
+  {
+    "restaurantId": 32,
+    "restaurantName": "Veg Restaurant 32",
+    "restaurantType": "Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 135
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 202
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 74
+      }
+    ]
+  },
+  {
+    "restaurantId": 33,
+    "restaurantName": "Veg Restaurant 33",
+    "restaurantType": "Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 193
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 160
+      }
+    ]
+  },
+  {
+    "restaurantId": 34,
+    "restaurantName": "Veg Restaurant 34",
+    "restaurantType": "Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 180
+      },
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 257
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 257
+      }
+    ]
+  },
+  {
+    "restaurantId": 35,
+    "restaurantName": "Veg Restaurant 35",
+    "restaurantType": "Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 208
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 188
+      }
+    ]
+  },
+  {
+    "restaurantId": 36,
+    "restaurantName": "Veg Restaurant 36",
+    "restaurantType": "Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 179
+      },
+      {
+        "foodName": "Paneer Butter Masala",
+        "veg": true,
+        "price": 203
+      },
+      {
+        "foodName": "Rava Upma",
+        "veg": true,
+        "price": 241
+      }
+    ]
+  },
+  {
+    "restaurantId": 37,
+    "restaurantName": "Veg Restaurant 37",
+    "restaurantType": "Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 213
+      },
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 225
+      }
+    ]
+  },
+  {
+    "restaurantId": 38,
+    "restaurantName": "Veg Restaurant 38",
+    "restaurantType": "Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 138
+      },
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 145
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 225
+      }
+    ]
+  },
+  {
+    "restaurantId": 39,
+    "restaurantName": "Veg Restaurant 39",
+    "restaurantType": "Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 273
+      },
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 108
+      }
+    ]
+  },
+  {
+    "restaurantId": 40,
+    "restaurantName": "Veg Restaurant 40",
+    "restaurantType": "Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 230
+      },
+      {
+        "foodName": "Paneer Butter Masala",
+        "veg": true,
+        "price": 196
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 205
+      }
+    ]
+  },
+  {
+    "restaurantId": 41,
+    "restaurantName": "Veg Restaurant 41",
+    "restaurantType": "Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 214
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 241
+      }
+    ]
+  },
+  {
+    "restaurantId": 42,
+    "restaurantName": "Veg Restaurant 42",
+    "restaurantType": "Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 119
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 294
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 157
+      }
+    ]
+  },
+  {
+    "restaurantId": 43,
+    "restaurantName": "Veg Restaurant 43",
+    "restaurantType": "Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 273
+      },
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 82
+      }
+    ]
+  },
+  {
+    "restaurantId": 44,
+    "restaurantName": "Veg Restaurant 44",
+    "restaurantType": "Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 123
+      },
+      {
+        "foodName": "Paneer Butter Masala",
+        "veg": true,
+        "price": 115
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 191
+      }
+    ]
+  },
+  {
+    "restaurantId": 45,
+    "restaurantName": "Veg Restaurant 45",
+    "restaurantType": "Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 251
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 243
+      }
+    ]
+  },
+  {
+    "restaurantId": 46,
+    "restaurantName": "Veg Restaurant 46",
+    "restaurantType": "Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 234
+      },
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 78
+      },
+      {
+        "foodName": "Paneer Butter Masala",
+        "veg": true,
+        "price": 99
+      }
+    ]
+  },
+  {
+    "restaurantId": 47,
+    "restaurantName": "Veg Restaurant 47",
+    "restaurantType": "Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 77
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 62
+      }
+    ]
+  },
+  {
+    "restaurantId": 48,
+    "restaurantName": "Veg Restaurant 48",
+    "restaurantType": "Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 162
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 80
+      },
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 291
+      }
+    ]
+  },
+  {
+    "restaurantId": 49,
+    "restaurantName": "Veg Restaurant 49",
+    "restaurantType": "Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 143
+      },
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 73
+      }
+    ]
+  },
+  {
+    "restaurantId": 50,
+    "restaurantName": "Veg Restaurant 50",
+    "restaurantType": "Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Paneer Butter Masala",
+        "veg": true,
+        "price": 263
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 90
+      },
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 277
+      }
+    ]
+  },
+  {
+    "restaurantId": 51,
+    "restaurantName": "Veg Restaurant 51",
+    "restaurantType": "Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 181
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 296
+      }
+    ]
+  },
+  {
+    "restaurantId": 52,
+    "restaurantName": "Veg Restaurant 52",
+    "restaurantType": "Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 99
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 205
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 297
+      }
+    ]
+  },
+  {
+    "restaurantId": 53,
+    "restaurantName": "Veg Restaurant 53",
+    "restaurantType": "Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 127
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 238
+      }
+    ]
+  },
+  {
+    "restaurantId": 54,
+    "restaurantName": "Veg Restaurant 54",
+    "restaurantType": "Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 170
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 225
+      },
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 148
+      }
+    ]
+  },
+  {
+    "restaurantId": 55,
+    "restaurantName": "Veg Restaurant 55",
+    "restaurantType": "Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 241
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 191
+      }
+    ]
+  },
+  {
+    "restaurantId": 56,
+    "restaurantName": "Veg Restaurant 56",
+    "restaurantType": "Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Paneer Butter Masala",
+        "veg": true,
+        "price": 260
+      },
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 269
+      },
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 144
+      }
+    ]
+  },
+  {
+    "restaurantId": 57,
+    "restaurantName": "Veg Restaurant 57",
+    "restaurantType": "Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 135
+      },
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 187
+      }
+    ]
+  },
+  {
+    "restaurantId": 58,
+    "restaurantName": "Veg Restaurant 58",
+    "restaurantType": "Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 293
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 235
+      },
+      {
+        "foodName": "Rava Upma",
+        "veg": true,
+        "price": 236
+      }
+    ]
+  },
+  {
+    "restaurantId": 59,
+    "restaurantName": "Veg Restaurant 59",
+    "restaurantType": "Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 216
+      },
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 272
+      }
+    ]
+  },
+  {
+    "restaurantId": 60,
+    "restaurantName": "Veg Restaurant 60",
+    "restaurantType": "Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Rava Upma",
+        "veg": true,
+        "price": 179
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 125
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 119
+      }
+    ]
+  },
+  {
+    "restaurantId": 61,
+    "restaurantName": "Veg Restaurant 61",
+    "restaurantType": "Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Paneer Butter Masala",
+        "veg": true,
+        "price": 263
+      },
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 137
+      }
+    ]
+  },
+  {
+    "restaurantId": 62,
+    "restaurantName": "Veg Restaurant 62",
+    "restaurantType": "Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 76
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 110
+      },
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 192
+      }
+    ]
+  },
+  {
+    "restaurantId": 63,
+    "restaurantName": "Veg Restaurant 63",
+    "restaurantType": "Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 185
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 280
+      }
+    ]
+  },
+  {
+    "restaurantId": 64,
+    "restaurantName": "Veg Restaurant 64",
+    "restaurantType": "Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 170
+      },
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 197
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 62
+      }
+    ]
+  },
+  {
+    "restaurantId": 65,
+    "restaurantName": "Veg Restaurant 65",
+    "restaurantType": "Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 64
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 209
+      }
+    ]
+  },
+  {
+    "restaurantId": 66,
+    "restaurantName": "Veg Restaurant 66",
+    "restaurantType": "Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 143
+      },
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 167
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 252
+      }
+    ]
+  },
+  {
+    "restaurantId": 67,
+    "restaurantName": "Veg Restaurant 67",
+    "restaurantType": "Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 215
+      },
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 280
+      }
+    ]
+  },
+  {
+    "restaurantId": 68,
+    "restaurantName": "Veg Restaurant 68",
+    "restaurantType": "Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 130
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 177
+      },
+      {
+        "foodName": "Rava Upma",
+        "veg": true,
+        "price": 129
+      }
+    ]
+  },
+  {
+    "restaurantId": 69,
+    "restaurantName": "Veg Restaurant 69",
+    "restaurantType": "Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 105
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 120
+      }
+    ]
+  },
+  {
+    "restaurantId": 70,
+    "restaurantName": "Veg Restaurant 70",
+    "restaurantType": "Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 242
+      },
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 211
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 160
+      }
+    ]
+  },
+  {
+    "restaurantId": 71,
+    "restaurantName": "Veg Restaurant 71",
+    "restaurantType": "Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 221
+      },
+      {
+        "foodName": "Rava Upma",
+        "veg": true,
+        "price": 192
+      }
+    ]
+  },
+  {
+    "restaurantId": 72,
+    "restaurantName": "Veg Restaurant 72",
+    "restaurantType": "Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 180
+      },
+      {
+        "foodName": "Rajma Chawal",
+        "veg": true,
+        "price": 299
+      },
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 277
+      }
+    ]
+  },
+  {
+    "restaurantId": 73,
+    "restaurantName": "Veg Restaurant 73",
+    "restaurantType": "Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Rava Upma",
+        "veg": true,
+        "price": 238
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 279
+      }
+    ]
+  },
+  {
+    "restaurantId": 74,
+    "restaurantName": "Veg Restaurant 74",
+    "restaurantType": "Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 236
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 161
+      },
+      {
+        "foodName": "Paneer Butter Masala",
+        "veg": true,
+        "price": 140
+      }
+    ]
+  },
+  {
+    "restaurantId": 75,
+    "restaurantName": "Veg Restaurant 75",
+    "restaurantType": "Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Aloo Gobi",
+        "veg": true,
+        "price": 285
+      },
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 264
+      }
+    ]
+  },
+  {
+    "restaurantId": 76,
+    "restaurantName": "Veg Restaurant 76",
+    "restaurantType": "Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 66
+      },
+      {
+        "foodName": "Veg Fried Rice",
+        "veg": true,
+        "price": 82
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 108
+      }
+    ]
+  },
+  {
+    "restaurantId": 77,
+    "restaurantName": "Veg Restaurant 77",
+    "restaurantType": "Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 212
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 163
+      }
+    ]
+  },
+  {
+    "restaurantId": 78,
+    "restaurantName": "Veg Restaurant 78",
+    "restaurantType": "Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 63
+      },
+      {
+        "foodName": "Aloo Paratha",
+        "veg": true,
+        "price": 220
+      },
+      {
+        "foodName": "Idli Sambhar",
+        "veg": true,
+        "price": 277
+      }
+    ]
+  },
+  {
+    "restaurantId": 79,
+    "restaurantName": "Veg Restaurant 79",
+    "restaurantType": "Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Chole Bhature",
+        "veg": true,
+        "price": 276
+      },
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 153
+      }
+    ]
+  },
+  {
+    "restaurantId": 80,
+    "restaurantName": "Veg Restaurant 80",
+    "restaurantType": "Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Masala Dosa",
+        "veg": true,
+        "price": 215
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 195
+      },
+      {
+        "foodName": "Paneer Butter Masala",
+        "veg": true,
+        "price": 205
+      }
+    ]
+  },
+  {
+    "restaurantId": 81,
+    "restaurantName": "NonVeg Restaurant 1",
+    "restaurantType": "Non-Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 128
+      },
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 79
+      }
+    ]
+  },
+  {
+    "restaurantId": 82,
+    "restaurantName": "NonVeg Restaurant 2",
+    "restaurantType": "Non-Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 189
+      },
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 240
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 204
+      }
+    ]
+  },
+  {
+    "restaurantId": 83,
+    "restaurantName": "NonVeg Restaurant 3",
+    "restaurantType": "Non-Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 167
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 163
+      }
+    ]
+  },
+  {
+    "restaurantId": 84,
+    "restaurantName": "NonVeg Restaurant 4",
+    "restaurantType": "Non-Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 253
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 234
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 260
+      }
+    ]
+  },
+  {
+    "restaurantId": 85,
+    "restaurantName": "NonVeg Restaurant 5",
+    "restaurantType": "Non-Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 253
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 113
+      }
+    ]
+  },
+  {
+    "restaurantId": 86,
+    "restaurantName": "NonVeg Restaurant 6",
+    "restaurantType": "Non-Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 296
+      },
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 170
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 54
+      }
+    ]
+  },
+  {
+    "restaurantId": 87,
+    "restaurantName": "NonVeg Restaurant 7",
+    "restaurantType": "Non-Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 109
+      },
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 194
+      }
+    ]
+  },
+  {
+    "restaurantId": 88,
+    "restaurantName": "NonVeg Restaurant 8",
+    "restaurantType": "Non-Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 251
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 258
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 207
+      }
+    ]
+  },
+  {
+    "restaurantId": 89,
+    "restaurantName": "NonVeg Restaurant 9",
+    "restaurantType": "Non-Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 226
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 271
+      }
+    ]
+  },
+  {
+    "restaurantId": 90,
+    "restaurantName": "NonVeg Restaurant 10",
+    "restaurantType": "Non-Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 226
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 216
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 164
+      }
+    ]
+  },
+  {
+    "restaurantId": 91,
+    "restaurantName": "NonVeg Restaurant 11",
+    "restaurantType": "Non-Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 206
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 281
+      }
+    ]
+  },
+  {
+    "restaurantId": 92,
+    "restaurantName": "NonVeg Restaurant 12",
+    "restaurantType": "Non-Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 297
+      },
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 281
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 167
+      }
+    ]
+  },
+  {
+    "restaurantId": 93,
+    "restaurantName": "NonVeg Restaurant 13",
+    "restaurantType": "Non-Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 154
+      },
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 182
+      }
+    ]
+  },
+  {
+    "restaurantId": 94,
+    "restaurantName": "NonVeg Restaurant 14",
+    "restaurantType": "Non-Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 132
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 157
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 102
+      }
+    ]
+  },
+  {
+    "restaurantId": 95,
+    "restaurantName": "NonVeg Restaurant 15",
+    "restaurantType": "Non-Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 53
+      },
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 97
+      }
+    ]
+  },
+  {
+    "restaurantId": 96,
+    "restaurantName": "NonVeg Restaurant 16",
+    "restaurantType": "Non-Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 163
+      },
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 287
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 226
+      }
+    ]
+  },
+  {
+    "restaurantId": 97,
+    "restaurantName": "NonVeg Restaurant 17",
+    "restaurantType": "Non-Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 114
+      },
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 229
+      }
+    ]
+  },
+  {
+    "restaurantId": 98,
+    "restaurantName": "NonVeg Restaurant 18",
+    "restaurantType": "Non-Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 62
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 105
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 242
+      }
+    ]
+  },
+  {
+    "restaurantId": 99,
+    "restaurantName": "NonVeg Restaurant 19",
+    "restaurantType": "Non-Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 294
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 112
+      }
+    ]
+  },
+  {
+    "restaurantId": 100,
+    "restaurantName": "NonVeg Restaurant 20",
+    "restaurantType": "Non-Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 176
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 278
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 59
+      }
+    ]
+  },
+  {
+    "restaurantId": 101,
+    "restaurantName": "NonVeg Restaurant 21",
+    "restaurantType": "Non-Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 146
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 203
+      }
+    ]
+  },
+  {
+    "restaurantId": 102,
+    "restaurantName": "NonVeg Restaurant 22",
+    "restaurantType": "Non-Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 52
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 231
+      },
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 77
+      }
+    ]
+  },
+  {
+    "restaurantId": 103,
+    "restaurantName": "NonVeg Restaurant 23",
+    "restaurantType": "Non-Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 285
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 212
+      }
+    ]
+  },
+  {
+    "restaurantId": 104,
+    "restaurantName": "NonVeg Restaurant 24",
+    "restaurantType": "Non-Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 232
+      },
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 81
+      },
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 124
+      }
+    ]
+  },
+  {
+    "restaurantId": 105,
+    "restaurantName": "NonVeg Restaurant 25",
+    "restaurantType": "Non-Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 247
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 240
+      }
+    ]
+  },
+  {
+    "restaurantId": 106,
+    "restaurantName": "NonVeg Restaurant 26",
+    "restaurantType": "Non-Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 296
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 277
+      },
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 167
+      }
+    ]
+  },
+  {
+    "restaurantId": 107,
+    "restaurantName": "NonVeg Restaurant 27",
+    "restaurantType": "Non-Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 254
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 120
+      }
+    ]
+  },
+  {
+    "restaurantId": 108,
+    "restaurantName": "NonVeg Restaurant 28",
+    "restaurantType": "Non-Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 275
+      },
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 107
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 116
+      }
+    ]
+  },
+  {
+    "restaurantId": 109,
+    "restaurantName": "NonVeg Restaurant 29",
+    "restaurantType": "Non-Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 73
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 69
+      }
+    ]
+  },
+  {
+    "restaurantId": 110,
+    "restaurantName": "NonVeg Restaurant 30",
+    "restaurantType": "Non-Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 160
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 184
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 264
+      }
+    ]
+  },
+  {
+    "restaurantId": 111,
+    "restaurantName": "NonVeg Restaurant 31",
+    "restaurantType": "Non-Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 141
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 122
+      }
+    ]
+  },
+  {
+    "restaurantId": 112,
+    "restaurantName": "NonVeg Restaurant 32",
+    "restaurantType": "Non-Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 235
+      },
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 224
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 295
+      }
+    ]
+  },
+  {
+    "restaurantId": 113,
+    "restaurantName": "NonVeg Restaurant 33",
+    "restaurantType": "Non-Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 260
+      },
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 198
+      }
+    ]
+  },
+  {
+    "restaurantId": 114,
+    "restaurantName": "NonVeg Restaurant 34",
+    "restaurantType": "Non-Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 262
+      },
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 127
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 258
+      }
+    ]
+  },
+  {
+    "restaurantId": 115,
+    "restaurantName": "NonVeg Restaurant 35",
+    "restaurantType": "Non-Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 218
+      },
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 142
+      }
+    ]
+  },
+  {
+    "restaurantId": 116,
+    "restaurantName": "NonVeg Restaurant 36",
+    "restaurantType": "Non-Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 53
+      },
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 237
+      },
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 181
+      }
+    ]
+  },
+  {
+    "restaurantId": 117,
+    "restaurantName": "NonVeg Restaurant 37",
+    "restaurantType": "Non-Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 172
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 265
+      }
+    ]
+  },
+  {
+    "restaurantId": 118,
+    "restaurantName": "NonVeg Restaurant 38",
+    "restaurantType": "Non-Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 228
+      },
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 261
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 112
+      }
+    ]
+  },
+  {
+    "restaurantId": 119,
+    "restaurantName": "NonVeg Restaurant 39",
+    "restaurantType": "Non-Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 167
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 217
+      }
+    ]
+  },
+  {
+    "restaurantId": 120,
+    "restaurantName": "NonVeg Restaurant 40",
+    "restaurantType": "Non-Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 147
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 156
+      },
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 101
+      }
+    ]
+  },
+  {
+    "restaurantId": 121,
+    "restaurantName": "NonVeg Restaurant 41",
+    "restaurantType": "Non-Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 265
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 59
+      }
+    ]
+  },
+  {
+    "restaurantId": 122,
+    "restaurantName": "NonVeg Restaurant 42",
+    "restaurantType": "Non-Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 230
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 284
+      },
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 277
+      }
+    ]
+  },
+  {
+    "restaurantId": 123,
+    "restaurantName": "NonVeg Restaurant 43",
+    "restaurantType": "Non-Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 219
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 239
+      }
+    ]
+  },
+  {
+    "restaurantId": 124,
+    "restaurantName": "NonVeg Restaurant 44",
+    "restaurantType": "Non-Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 235
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 108
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 107
+      }
+    ]
+  },
+  {
+    "restaurantId": 125,
+    "restaurantName": "NonVeg Restaurant 45",
+    "restaurantType": "Non-Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 277
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 291
+      }
+    ]
+  },
+  {
+    "restaurantId": 126,
+    "restaurantName": "NonVeg Restaurant 46",
+    "restaurantType": "Non-Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 205
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 209
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 76
+      }
+    ]
+  },
+  {
+    "restaurantId": 127,
+    "restaurantName": "NonVeg Restaurant 47",
+    "restaurantType": "Non-Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 187
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 251
+      }
+    ]
+  },
+  {
+    "restaurantId": 128,
+    "restaurantName": "NonVeg Restaurant 48",
+    "restaurantType": "Non-Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 209
+      },
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 120
+      },
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 125
+      }
+    ]
+  },
+  {
+    "restaurantId": 129,
+    "restaurantName": "NonVeg Restaurant 49",
+    "restaurantType": "Non-Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 79
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 139
+      }
+    ]
+  },
+  {
+    "restaurantId": 130,
+    "restaurantName": "NonVeg Restaurant 50",
+    "restaurantType": "Non-Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 219
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 149
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 270
+      }
+    ]
+  },
+  {
+    "restaurantId": 131,
+    "restaurantName": "NonVeg Restaurant 51",
+    "restaurantType": "Non-Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 88
+      },
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 170
+      }
+    ]
+  },
+  {
+    "restaurantId": 132,
+    "restaurantName": "NonVeg Restaurant 52",
+    "restaurantType": "Non-Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 53
+      },
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 221
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 60
+      }
+    ]
+  },
+  {
+    "restaurantId": 133,
+    "restaurantName": "NonVeg Restaurant 53",
+    "restaurantType": "Non-Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 277
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 285
+      }
+    ]
+  },
+  {
+    "restaurantId": 134,
+    "restaurantName": "NonVeg Restaurant 54",
+    "restaurantType": "Non-Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 178
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 213
+      },
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 274
+      }
+    ]
+  },
+  {
+    "restaurantId": 135,
+    "restaurantName": "NonVeg Restaurant 55",
+    "restaurantType": "Non-Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 228
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 221
+      }
+    ]
+  },
+  {
+    "restaurantId": 136,
+    "restaurantName": "NonVeg Restaurant 56",
+    "restaurantType": "Non-Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 143
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 183
+      },
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 263
+      }
+    ]
+  },
+  {
+    "restaurantId": 137,
+    "restaurantName": "NonVeg Restaurant 57",
+    "restaurantType": "Non-Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 185
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 229
+      }
+    ]
+  },
+  {
+    "restaurantId": 138,
+    "restaurantName": "NonVeg Restaurant 58",
+    "restaurantType": "Non-Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 231
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 261
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 216
+      }
+    ]
+  },
+  {
+    "restaurantId": 139,
+    "restaurantName": "NonVeg Restaurant 59",
+    "restaurantType": "Non-Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 288
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 166
+      }
+    ]
+  },
+  {
+    "restaurantId": 140,
+    "restaurantName": "NonVeg Restaurant 60",
+    "restaurantType": "Non-Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 133
+      },
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 232
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 157
+      }
+    ]
+  },
+  {
+    "restaurantId": 141,
+    "restaurantName": "NonVeg Restaurant 61",
+    "restaurantType": "Non-Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 139
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 217
+      }
+    ]
+  },
+  {
+    "restaurantId": 142,
+    "restaurantName": "NonVeg Restaurant 62",
+    "restaurantType": "Non-Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 91
+      },
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 115
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 186
+      }
+    ]
+  },
+  {
+    "restaurantId": 143,
+    "restaurantName": "NonVeg Restaurant 63",
+    "restaurantType": "Non-Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 84
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 227
+      }
+    ]
+  },
+  {
+    "restaurantId": 144,
+    "restaurantName": "NonVeg Restaurant 64",
+    "restaurantType": "Non-Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 80
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 284
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 236
+      }
+    ]
+  },
+  {
+    "restaurantId": 145,
+    "restaurantName": "NonVeg Restaurant 65",
+    "restaurantType": "Non-Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 178
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 54
+      }
+    ]
+  },
+  {
+    "restaurantId": 146,
+    "restaurantName": "NonVeg Restaurant 66",
+    "restaurantType": "Non-Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 254
+      },
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 143
+      },
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 207
+      }
+    ]
+  },
+  {
+    "restaurantId": 147,
+    "restaurantName": "NonVeg Restaurant 67",
+    "restaurantType": "Non-Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 155
+      },
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 111
+      }
+    ]
+  },
+  {
+    "restaurantId": 148,
+    "restaurantName": "NonVeg Restaurant 68",
+    "restaurantType": "Non-Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 82
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 196
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 118
+      }
+    ]
+  },
+  {
+    "restaurantId": 149,
+    "restaurantName": "NonVeg Restaurant 69",
+    "restaurantType": "Non-Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 225
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 267
+      }
+    ]
+  },
+  {
+    "restaurantId": 150,
+    "restaurantName": "NonVeg Restaurant 70",
+    "restaurantType": "Non-Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 233
+      },
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 192
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 270
+      }
+    ]
+  },
+  {
+    "restaurantId": 151,
+    "restaurantName": "NonVeg Restaurant 71",
+    "restaurantType": "Non-Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 174
+      },
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 52
+      }
+    ]
+  },
+  {
+    "restaurantId": 152,
+    "restaurantName": "NonVeg Restaurant 72",
+    "restaurantType": "Non-Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Prawn Curry",
+        "veg": false,
+        "price": 201
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 206
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 128
+      }
+    ]
+  },
+  {
+    "restaurantId": 153,
+    "restaurantName": "NonVeg Restaurant 73",
+    "restaurantType": "Non-Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 216
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 153
+      }
+    ]
+  },
+  {
+    "restaurantId": 154,
+    "restaurantName": "NonVeg Restaurant 74",
+    "restaurantType": "Non-Veg",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 295
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 211
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 225
+      }
+    ]
+  },
+  {
+    "restaurantId": 155,
+    "restaurantName": "NonVeg Restaurant 75",
+    "restaurantType": "Non-Veg",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 288
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 192
+      }
+    ]
+  },
+  {
+    "restaurantId": 156,
+    "restaurantName": "NonVeg Restaurant 76",
+    "restaurantType": "Non-Veg",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 137
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 129
+      },
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 75
+      }
+    ]
+  },
+  {
+    "restaurantId": 157,
+    "restaurantName": "NonVeg Restaurant 77",
+    "restaurantType": "Non-Veg",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 292
+      },
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 158
+      }
+    ]
+  },
+  {
+    "restaurantId": 158,
+    "restaurantName": "NonVeg Restaurant 78",
+    "restaurantType": "Non-Veg",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 170
+      },
+      {
+        "foodName": "Mutton Kebab",
+        "veg": false,
+        "price": 65
+      },
+      {
+        "foodName": "Chicken 65",
+        "veg": false,
+        "price": 231
+      }
+    ]
+  },
+  {
+    "restaurantId": 159,
+    "restaurantName": "NonVeg Restaurant 79",
+    "restaurantType": "Non-Veg",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Egg Curry",
+        "veg": false,
+        "price": 128
+      },
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 265
+      }
+    ]
+  },
+  {
+    "restaurantId": 160,
+    "restaurantName": "NonVeg Restaurant 80",
+    "restaurantType": "Non-Veg",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Mutton Biryani",
+        "veg": false,
+        "price": 220
+      },
+      {
+        "foodName": "Chicken Fry",
+        "veg": false,
+        "price": 242
+      },
+      {
+        "foodName": "Fish Curry",
+        "veg": false,
+        "price": 231
+      }
+    ]
+  },
+  {
+    "restaurantId": 161,
+    "restaurantName": "Both Restaurant 1",
+    "restaurantType": "Both",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Gobi Manchurian",
+        "veg": true,
+        "price": 266
+      },
+      {
+        "foodName": "Prawn Masala",
+        "veg": false,
+        "price": 108
+      }
+    ]
+  },
+  {
+    "restaurantId": 162,
+    "restaurantName": "Both Restaurant 2",
+    "restaurantType": "Both",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 53
+      },
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 111
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 106
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 73
+      }
+    ]
+  },
+  {
+    "restaurantId": 163,
+    "restaurantName": "Both Restaurant 3",
+    "restaurantType": "Both",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 94
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 275
+      }
+    ]
+  },
+  {
+    "restaurantId": 164,
+    "restaurantName": "Both Restaurant 4",
+    "restaurantType": "Both",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 110
+      },
+      {
+        "foodName": "Vegetable Noodles",
+        "veg": true,
+        "price": 108
+      },
+      {
+        "foodName": "Prawn Masala",
+        "veg": false,
+        "price": 265
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 78
+      }
+    ]
+  },
+  {
+    "restaurantId": 165,
+    "restaurantName": "Both Restaurant 5",
+    "restaurantType": "Both",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 61
+      },
+      {
+        "foodName": "Prawn Masala",
+        "veg": false,
+        "price": 247
+      }
+    ]
+  },
+  {
+    "restaurantId": 166,
+    "restaurantName": "Both Restaurant 6",
+    "restaurantType": "Both",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 292
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 58
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 116
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 91
+      }
+    ]
+  },
+  {
+    "restaurantId": 167,
+    "restaurantName": "Both Restaurant 7",
+    "restaurantType": "Both",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 293
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 199
+      }
+    ]
+  },
+  {
+    "restaurantId": 168,
+    "restaurantName": "Both Restaurant 8",
+    "restaurantType": "Both",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 294
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 244
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 166
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 228
+      }
+    ]
+  },
+  {
+    "restaurantId": 169,
+    "restaurantName": "Both Restaurant 9",
+    "restaurantType": "Both",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Gobi Manchurian",
+        "veg": true,
+        "price": 174
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 81
+      }
+    ]
+  },
+  {
+    "restaurantId": 170,
+    "restaurantName": "Both Restaurant 10",
+    "restaurantType": "Both",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Gobi Manchurian",
+        "veg": true,
+        "price": 198
+      },
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 128
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 174
+      },
+      {
+        "foodName": "Prawn Masala",
+        "veg": false,
+        "price": 163
+      }
+    ]
+  },
+  {
+    "restaurantId": 171,
+    "restaurantName": "Both Restaurant 11",
+    "restaurantType": "Both",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Gobi Manchurian",
+        "veg": true,
+        "price": 276
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 225
+      }
+    ]
+  },
+  {
+    "restaurantId": 172,
+    "restaurantName": "Both Restaurant 12",
+    "restaurantType": "Both",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Gobi Manchurian",
+        "veg": true,
+        "price": 197
+      },
+      {
+        "foodName": "Vegetable Noodles",
+        "veg": true,
+        "price": 165
+      },
+      {
+        "foodName": "Prawn Masala",
+        "veg": false,
+        "price": 134
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 202
+      }
+    ]
+  },
+  {
+    "restaurantId": 173,
+    "restaurantName": "Both Restaurant 13",
+    "restaurantType": "Both",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Vegetable Noodles",
+        "veg": true,
+        "price": 232
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 161
+      }
+    ]
+  },
+  {
+    "restaurantId": 174,
+    "restaurantName": "Both Restaurant 14",
+    "restaurantType": "Both",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 105
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 172
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 140
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 120
+      }
+    ]
+  },
+  {
+    "restaurantId": 175,
+    "restaurantName": "Both Restaurant 15",
+    "restaurantType": "Both",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 186
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 268
+      }
+    ]
+  },
+  {
+    "restaurantId": 176,
+    "restaurantName": "Both Restaurant 16",
+    "restaurantType": "Both",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 197
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 230
+      },
+      {
+        "foodName": "Prawn Masala",
+        "veg": false,
+        "price": 57
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 72
+      }
+    ]
+  },
+  {
+    "restaurantId": 177,
+    "restaurantName": "Both Restaurant 17",
+    "restaurantType": "Both",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Vegetable Noodles",
+        "veg": true,
+        "price": 186
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 284
+      }
+    ]
+  },
+  {
+    "restaurantId": 178,
+    "restaurantName": "Both Restaurant 18",
+    "restaurantType": "Both",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Gobi Manchurian",
+        "veg": true,
+        "price": 212
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 143
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 282
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 113
+      }
+    ]
+  },
+  {
+    "restaurantId": 179,
+    "restaurantName": "Both Restaurant 19",
+    "restaurantType": "Both",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 51
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 86
+      }
+    ]
+  },
+  {
+    "restaurantId": 180,
+    "restaurantName": "Both Restaurant 20",
+    "restaurantType": "Both",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 149
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 204
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 284
+      },
+      {
+        "foodName": "Prawn Masala",
+        "veg": false,
+        "price": 176
+      }
+    ]
+  },
+  {
+    "restaurantId": 181,
+    "restaurantName": "Both Restaurant 21",
+    "restaurantType": "Both",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 186
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 192
+      }
+    ]
+  },
+  {
+    "restaurantId": 182,
+    "restaurantName": "Both Restaurant 22",
+    "restaurantType": "Both",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 280
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 129
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 55
+      },
+      {
+        "foodName": "Prawn Masala",
+        "veg": false,
+        "price": 131
+      }
+    ]
+  },
+  {
+    "restaurantId": 183,
+    "restaurantName": "Both Restaurant 23",
+    "restaurantType": "Both",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 103
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 282
+      }
+    ]
+  },
+  {
+    "restaurantId": 184,
+    "restaurantName": "Both Restaurant 24",
+    "restaurantType": "Both",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Vegetable Noodles",
+        "veg": true,
+        "price": 95
+      },
+      {
+        "foodName": "Gobi Manchurian",
+        "veg": true,
+        "price": 109
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 256
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 205
+      }
+    ]
+  },
+  {
+    "restaurantId": 185,
+    "restaurantName": "Both Restaurant 25",
+    "restaurantType": "Both",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Vegetable Noodles",
+        "veg": true,
+        "price": 266
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 149
+      }
+    ]
+  },
+  {
+    "restaurantId": 186,
+    "restaurantName": "Both Restaurant 26",
+    "restaurantType": "Both",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 105
+      },
+      {
+        "foodName": "Vegetable Noodles",
+        "veg": true,
+        "price": 248
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 68
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 299
+      }
+    ]
+  },
+  {
+    "restaurantId": 187,
+    "restaurantName": "Both Restaurant 27",
+    "restaurantType": "Both",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 89
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 257
+      }
+    ]
+  },
+  {
+    "restaurantId": 188,
+    "restaurantName": "Both Restaurant 28",
+    "restaurantType": "Both",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Vegetable Noodles",
+        "veg": true,
+        "price": 68
+      },
+      {
+        "foodName": "Gobi Manchurian",
+        "veg": true,
+        "price": 265
+      },
+      {
+        "foodName": "Prawn Masala",
+        "veg": false,
+        "price": 218
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 77
+      }
+    ]
+  },
+  {
+    "restaurantId": 189,
+    "restaurantName": "Both Restaurant 29",
+    "restaurantType": "Both",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Vegetable Noodles",
+        "veg": true,
+        "price": 258
+      },
+      {
+        "foodName": "Prawn Masala",
+        "veg": false,
+        "price": 124
+      }
+    ]
+  },
+  {
+    "restaurantId": 190,
+    "restaurantName": "Both Restaurant 30",
+    "restaurantType": "Both",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Gobi Manchurian",
+        "veg": true,
+        "price": 169
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 245
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 85
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 236
+      }
+    ]
+  },
+  {
+    "restaurantId": 191,
+    "restaurantName": "Both Restaurant 31",
+    "restaurantType": "Both",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Vegetable Noodles",
+        "veg": true,
+        "price": 113
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 90
+      }
+    ]
+  },
+  {
+    "restaurantId": 192,
+    "restaurantName": "Both Restaurant 32",
+    "restaurantType": "Both",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Vegetable Noodles",
+        "veg": true,
+        "price": 172
+      },
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 124
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 204
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 121
+      }
+    ]
+  },
+  {
+    "restaurantId": 193,
+    "restaurantName": "Both Restaurant 33",
+    "restaurantType": "Both",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Gobi Manchurian",
+        "veg": true,
+        "price": 266
+      },
+      {
+        "foodName": "Chicken Biryani",
+        "veg": false,
+        "price": 215
+      }
+    ]
+  },
+  {
+    "restaurantId": 194,
+    "restaurantName": "Both Restaurant 34",
+    "restaurantType": "Both",
+    "location": "Pune",
+    "menu": [
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 280
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 206
+      },
+      {
+        "foodName": "Prawn Masala",
+        "veg": false,
+        "price": 228
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 194
+      }
+    ]
+  },
+  {
+    "restaurantId": 195,
+    "restaurantName": "Both Restaurant 35",
+    "restaurantType": "Both",
+    "location": "Kolkata",
+    "menu": [
+      {
+        "foodName": "Vegetable Noodles",
+        "veg": true,
+        "price": 56
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 213
+      }
+    ]
+  },
+  {
+    "restaurantId": 196,
+    "restaurantName": "Both Restaurant 36",
+    "restaurantType": "Both",
+    "location": "Delhi",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 89
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 181
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 150
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 281
+      }
+    ]
+  },
+  {
+    "restaurantId": 197,
+    "restaurantName": "Both Restaurant 37",
+    "restaurantType": "Both",
+    "location": "Mumbai",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 243
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 182
+      }
+    ]
+  },
+  {
+    "restaurantId": 198,
+    "restaurantName": "Both Restaurant 38",
+    "restaurantType": "Both",
+    "location": "Bangalore",
+    "menu": [
+      {
+        "foodName": "Veg Manchurian",
+        "veg": true,
+        "price": 152
+      },
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 179
+      },
+      {
+        "foodName": "Fish Fry",
+        "veg": false,
+        "price": 87
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 126
+      }
+    ]
+  },
+  {
+    "restaurantId": 199,
+    "restaurantName": "Both Restaurant 39",
+    "restaurantType": "Both",
+    "location": "Chennai",
+    "menu": [
+      {
+        "foodName": "Gobi Manchurian",
+        "veg": true,
+        "price": 54
+      },
+      {
+        "foodName": "Prawn Masala",
+        "veg": false,
+        "price": 143
+      }
+    ]
+  },
+  {
+    "restaurantId": 200,
+    "restaurantName": "Both Restaurant 40",
+    "restaurantType": "Both",
+    "location": "Hyderabad",
+    "menu": [
+      {
+        "foodName": "Paneer Tikka",
+        "veg": true,
+        "price": 291
+      },
+      {
+        "foodName": "Veg Biryani",
+        "veg": true,
+        "price": 291
+      },
+      {
+        "foodName": "Chicken Kebab",
+        "veg": false,
+        "price": 249
+      },
+      {
+        "foodName": "Mutton Curry",
+        "veg": false,
+        "price": 265
+      }
+    ]
+  }
+]
